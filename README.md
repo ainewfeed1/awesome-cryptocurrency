@@ -31,7 +31,7 @@
 
 - **[CoinGecko](https://www.coingecko.com/)** - A comprehensive platform for tracking cryptocurrency prices, volumes, and market data.
 - **[CoinMarketCap](https://coinmarketcap.com/)** - A popular site for cryptocurrency prices, market cap rankings, and information on thousands of cryptocurrencies.
-- **[Messari](https://messari.io/)** - A research and data platform for crypto assets.sets, offering insights into projects and market trends.
+- **[Messari](https://messari.io/)** - A research and data platform for crypto assets, offering insights into projects and market trends.
 - **[Investopedia Cryptocurrency Guide](https://www.investopedia.com/terms/c/cryptocurrency.asp)** - An in-depth guide covering the basics of cryptocurrency.
 - **[DeFi Pulse](https://defipulse.com/)** - A dashboard tracking DeFi (Decentralized Finance) projects and tokens.
 
@@ -39,7 +39,7 @@
 
 - **[What Is Cryptocurrency?](https://www.investopedia.com/terms/c/cryptocurrency.asp)** - An introductory guide explaining the basics of cryptocurrency.
 - **[How to Buy Bitcoin](https://www.coinbase.com/learn/buying/how-to-buy-bitcoin)** - A beginner’s guide to purchasing Bitcoin.
-- **[Crypto Security Best Practices](https://bitcoin.org/en/secure-your-wallet)** - Tips for keeping your crypto assets.sets safe.
+- **[Crypto Security Best Practices](https://bitcoin.org/en/secure-your-wallet)** - Tips for keeping your crypto assets safe.
 - **[Crypto Taxes Guide](https://www.coindesk.com/learn/cryptocurrency-tax-guide)** - A comprehensive guide to cryptocurrency taxes.
 
 ## Crypto Wallets
