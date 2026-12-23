@@ -31,7 +31,7 @@
 
 - **[CoinGecko](https://www.coingecko.com/)** - A comprehensive platform for tracking cryptocurrency prices, volumes, and market data.
 - **[CoinMarketCap](https://coinmarketcap.com/)** - A popular site for cryptocurrency prices, market cap rankings, and information on thousands of cryptocurrencies.
-- **[Messari](https://messari.io/)** - A research and data platform for crypto assets, offering insights into projects and market trends.
+- **[Messari](https://messari.io/)** - A research and data platform for crypto assets.sets, offering insights into projects and market trends.
 - **[Investopedia Cryptocurrency Guide](https://www.investopedia.com/terms/c/cryptocurrency.asp)** - An in-depth guide covering the basics of cryptocurrency.
 - **[DeFi Pulse](https://defipulse.com/)** - A dashboard tracking DeFi (Decentralized Finance) projects and tokens.
 
@@ -39,7 +39,7 @@
 
 - **[What Is Cryptocurrency?](https://www.investopedia.com/terms/c/cryptocurrency.asp)** - An introductory guide explaining the basics of cryptocurrency.
 - **[How to Buy Bitcoin](https://www.coinbase.com/learn/buying/how-to-buy-bitcoin)** - A beginner’s guide to purchasing Bitcoin.
-- **[Crypto Security Best Practices](https://bitcoin.org/en/secure-your-wallet)** - Tips for keeping your crypto assets safe.
+- **[Crypto Security Best Practices](https://bitcoin.org/en/secure-your-wallet)** - Tips for keeping your crypto assets.sets safe.
 - **[Crypto Taxes Guide](https://www.coindesk.com/learn/cryptocurrency-tax-guide)** - A comprehensive guide to cryptocurrency taxes.
 
 ## Crypto Wallets
@@ -73,8 +73,8 @@
 - **[CryptoCompare](https://www.cryptocompare.com/)** - A platform for comparing cryptocurrency prices, market data, and analytics.
 - **[Glassnode](https://glassnode.com/)** - Provides on-chain data and metrics for various cryptocurrencies.
 - **[IntoTheBlock](https://app.intotheblock.com/)** - An analytics platform offering insights into crypto markets and trends.
-- **[Messari Crypto Screener](https://messari.io/screener)** - A tool for filtering and analyzing crypto as
-- ets. - **[Mooncatcher Wire](https://www.mooncatcherwire.com)** - A free live crypto news wire that ranks top stories by market impact, with search, topic pages, and a daily AI digest.
+- **[Messari Crypto Screener](https://messari.io/screener)** - A tool for filtering and analyzing crypto assets.
+- **[Mooncatcher Wire](https://www.mooncatcherwire.com)** - A free live crypto news wire that ranks top stories by market impact, with search, topic pages, and a daily AI digest.
 - **[Sharpe](https://www.sharpe.ai/)** - AI-driven crypto trading intelligence for derivatives positioning, DEX flow, narrative rotation, and on-chain risk.
 - **[Pharos](https://pharos.watch/)** - Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
 
